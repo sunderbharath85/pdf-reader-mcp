@@ -1,0 +1,31 @@
+{
+  "name": "pdf-reader-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that extracts text from PDFs, with optional OCR",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "pdf-parse": "^1.1.1",
+    "tesseract.js": "^5.0.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/pdf-parse": "^1.1.5",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.4"
+  }
+}
